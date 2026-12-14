@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple HTML Form</title>
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+    <form action="/submit" method="post">
+        <label for="fname"  style="color: green;  font-style: italic;  color: green;  outline: none;">First Name:</label><br>
+        <input type="text" id="fname" name="fname"  style=" outline: none; border: 2px solid green;color: red; font-style: italic; text-transform: capitalize;"   ><br><br>
+        
+        <label for="lname" style="color: green;  font-style: italic;  color: green;  outline: none;" >Last Name:</label><br>
+        <input type="text" id="lname" name="lname" style=" outline: none; border: 2px solid green;color: red; font-style: italic; text-transform: capitalize;" ><br><br>
+        
+        <label for="email" style="color: green; font-style: italic; color: green; outline: none;">Email:</label><br>
+        <input type="email" id="email" name="email" required style=" outline: none; border: 2px solid green;color: red; font-style: italic; text-transform: capitalize;"><br><br>
+        
+        <label for="password" style="color: green; font-style: italic; color: green; outline: none;">Password:</label><br>
+        <input type="password" id="password" name="password" required style=" outline: none; border: 2px solid green;color: red; font-style: italic; text-transform: capitalize;"><br><br>
+        
+        <label for="gender" style="color: green; font-style: italic; color: green;outline: none; accent-color: red;">Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male" style=" outline: none; border: 2px solid green;color: red; font-style: italic; text-transform: capitalize;accent-color: red">
+        <label for="male" style="color: green; font-style: italic; color: green;outline: none; accent-color: red; accent-color: red">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female" style=" outline: none; border: 2px solid green;color: red; font-style: italic; text-transform: capitalize;accent-color: red">
+        <label for="female" style="color: green; font-style: italic; color: green;outline: none;accent-color: red">Female</label><br><br>
+        
+        <label for="country" style="color: green; font-style: italic; color: green;outline: none;">Country:</label><br>
+        <select id="country" name="country" style=" outline: none; border: 2px solid green;color: red; font-style: italic; text-transform: capitalize;">
+            <option value="">--Select--</option>
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="uk">UK</option>
+            
+        </select><br><br>
+        
+        <label for="about" style="color: green; font-style: italic; color: green; outline: none;">About You:</label><br>
+        <textarea id="about" name="about" rows="4" cols="30" style=" outline: none; border: 2px solid green;color: red; font-style: italic; text-transform: capitalize;"></textarea><br><br>
+       
+        <input type="submit" value="Submit" style=" outline: none; border: 2px solid green;color: red; font-style: italic; text-transform: capitalize; background:linear-gradient(pink, yellow);">
+        <input type="reset" value="Reset" style=" outline: none; border: 2px solid green;color: red; font-style: italic; text-transform: capitalize; background:linear-gradient(pink, yellow);">
+      
+    </form>
+
+</body>
+
+</html>
